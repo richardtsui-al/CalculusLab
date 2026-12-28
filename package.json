@@ -1,0 +1,11 @@
+{
+  "name": "calculus-lab",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "katex": "0.16.25",
+    "lucide": "0.554.0"
+  }
+}
